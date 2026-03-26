@@ -1,0 +1,13 @@
+Media Sample Data
+Copyright 2019 Amazon.com, Inc. or its affiliates. All Rights Reserved.
+
+This repository contains media sample data (H.264 video frames, H.265 video
+frames, and Opus audio samples) extracted from the Amazon Kinesis Video Streams
+WebRTC SDK for C project.
+
+Source: https://github.com/awslabs/amazon-kinesis-video-streams-webrtc-sdk-c
+Original path: samples/h264SampleFrames/, samples/h265SampleFrames/, samples/opusSampleFrames/
+License: Apache License, Version 2.0
+
+The sample data files are redistributed under the terms of the Apache License,
+Version 2.0. No modifications were made to the original files.
